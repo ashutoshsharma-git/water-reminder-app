@@ -1,4 +1,4 @@
-#making a water reminder app using plyer library
+#making a water reminder app using subprocess library
 
 import subprocess
 import time
